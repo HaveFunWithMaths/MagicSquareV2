@@ -1,0 +1,17 @@
+{
+  "name": "Ramanujan Magic Square",
+  "short_name": "MagicSquare",
+  "description": "Interactive Cyber-Magic 4x4 Ramanujan Magic Square puzzle and pattern showcase.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07090F",
+  "theme_color": "#07090F",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

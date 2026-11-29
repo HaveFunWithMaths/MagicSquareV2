@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#07090F"/>
+  <rect x="20" y="20" width="472" height="472" rx="80" stroke="#1F2937" stroke-width="6"/>
+  <!-- Corner HUD brackets -->
+  <path d="M56 104V56H104" stroke="#00F0FF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M408 56H456V104" stroke="#00F0FF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M56 408V456H104" stroke="#00F0FF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M456 408V456H408" stroke="#00F0FF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 4x4 Cyber-Magic Grid with Main Diagonal / Corners highlighted -->
+  <!-- Row 0 -->
+  <rect x="92" y="92" width="70" height="70" rx="14" fill="#00F0FF"/>
+  <rect x="176" y="92" width="70" height="70" rx="14" fill="#151B2B" stroke="#2A344A" stroke-width="4"/>
+  <rect x="260" y="92" width="70" height="70" rx="14" fill="#151B2B" stroke="#2A344A" stroke-width="4"/>
+  <rect x="344" y="92" width="70" height="70" rx="14" fill="#FCEE0A"/>
+  <!-- Row 1 -->
+  <rect x="92" y="176" width="70" height="70" rx="14" fill="#151B2B" stroke="#2A344A" stroke-width="4"/>
+  <rect x="176" y="176" width="70" height="70" rx="14" fill="#00F0FF"/>
+  <rect x="260" y="176" width="70" height="70" rx="14" fill="#FF2A85"/>
+  <rect x="344" y="176" width="70" height="70" rx="14" fill="#151B2B" stroke="#2A344A" stroke-width="4"/>
+  <!-- Row 2 -->
+  <rect x="92" y="260" width="70" height="70" rx="14" fill="#151B2B" stroke="#2A344A" stroke-width="4"/>
+  <rect x="176" y="260" width="70" height="70" rx="14" fill="#FF2A85"/>
+  <rect x="260" y="260" width="70" height="70" rx="14" fill="#00F0FF"/>
+  <rect x="344" y="260" width="70" height="70" rx="14" fill="#151B2B" stroke="#2A344A" stroke-width="4"/>
+  <!-- Row 3 -->
+  <rect x="92" y="344" width="70" height="70" rx="14" fill="#FCEE0A"/>
+  <rect x="176" y="344" width="70" height="70" rx="14" fill="#151B2B" stroke="#2A344A" stroke-width="4"/>
+  <rect x="260" y="344" width="70" height="70" rx="14" fill="#151B2B" stroke="#2A344A" stroke-width="4"/>
+  <rect x="344" y="344" width="70" height="70" rx="14" fill="#00F0FF"/>
+</svg>
